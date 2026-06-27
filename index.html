@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>職人級關西旅行藍圖 | Kyoto Trip WebApp</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Gaegu:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --fuji-blue: #3B7AAE;
+            --snow-white: #FFFFFF;
+            --warm-gray: #F8F9FA;
+            --pastel-pink: #FFDDE2;
+            --pastel-green: #E2F5E9;
+            --pastel-orange: #FFF0E2;
+        }
+
+        body {
+            font-family: 'Noto Sans TC', sans-serif;
+            background-color: var(--warm-gray);
+            /* 韓式點點背景 */
+            background-image: radial-gradient(#d1d5db 1px, transparent 1px);
+            background-size: 20px 20px;
+            color: #333;
+            padding-bottom: 100px;
+        }
+
+        .handwritten {
+            font-family: 'Gaegu', cursive;
+        }
+
+        .korean-card {
+            background: white;
+            border-radius: 2rem;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.03);
+            border: 1px solid rgba(59, 122, 174, 0.1);
+        }
+
+        .floating-nav {
+            position: fixed;
+            bottom: 20px;
+            left: 20px;
+            right: 20px;
+            background: rgba(255, 255, 255, 0.85);
+            backdrop-filter: blur(10px);
+            border-radius: 2rem;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+            z-index: 1000;
+            border: 1px solid rgba(255, 255, 255, 0.3);
+        }
+
+        .tag {
+            padding: 4px 12px;
+            border-radius: 999px;
+            font-size: 12px;
+            font-weight: 600;
+        }
+
+        .timeline-dot::before {
+            content: '';
+            position: absolute;
+            left: 19px;
+            top: 0;
+            bottom: 0;
+            width: 2px;
+            background: var(--fuji-blue);
+            opacity: 0.2;
+        }
+
+        .category-badge {
+            font-size: 10px;
+            padding: 2px 8px;
+            background: var(--fuji-blue);
+            color: white;
+            border-radius: 5px;
+            margin-right: 5px;
+        }
+    </style>
+</head>
+<body class="max-w-md mx-auto">
+
+    <header class="p-8 text-center">
+        <div class="inline-block px-4 py-1 bg-[#3B7AAE] text-white rounded-full text-xs mb-3 tracking-widest">EDITION 2026/06</div>
+        <h1 class="text-3xl font-bold text-slate-800 tracking-tight">職人級關西旅行<span class="text-[#3B7AAE]">藍圖</span></h1>
+        <p class="text-sm text-slate-500 mt-2 handwritten text-lg">避開擁擠人潮的極致策略 🕊️</p>
+    </header>
+
+    <main class="px-5 space-y-6">
+
+        <section class="korean-card p-6">
+            <div class="flex items-center mb-4">
+                <span class="category-badge">交通</span>
+                <h2 class="text-lg font-bold text-slate-700">關西機場 (KIX) 抵達策略</h2>
+            </div>
+            <div class="space-y-4">
+                <div class="bg-blue-50 p-4 rounded-2xl border border-blue-100">
+                    <div class="flex justify-between items-start">
+                        <div>
+                            <p class="font-bold text-[#3B7AAE]">南海電鐵 Rapi:t</p>
+                            <p class="text-xs text-slate-500">直達難波 (34min) | 專屬行李區</p>
+                        </div>
+                        <span class="tag bg-[#FFDDE2] text-pink-600">#必搭</span>
+                    </div>
+                </div>
+                <div class="bg-blue-50 p-4 rounded-2xl border border-blue-100">
+                    <p class="font-bold text-[#3B7AAE]">JR Haruka 特快</p>
+                    <p class="text-xs text-slate-500">直達京都/梅田 | 推薦電子票走人工通道</p>
+                </div>
+                <div class="bg-amber-50 p-3 rounded-xl text-xs text-amber-700">
+                    💡 2026 支付升級：部分車站支援信用卡感應進站，請認明專屬標誌。
+                </div>
+            </div>
+        </section>
+
+        <section class="korean-card p-6 relative">
+            <div class="flex items-center mb-4">
+                <span class="category-badge">景點</span>
+                <h2 class="text-lg font-bold text-slate-700">清水寺：時空破局圖</h2>
+                <span class="ml-auto tag bg-purple-100 text-purple-600">#必拍</span>
+            </div>
+            
+            <div class="relative pl-10 space-y-8 timeline-dot">
+                <div class="relative">
+                    <div class="absolute -left-10 w-5 h-5 bg-[#3B7AAE] rounded-full border-4 border-white shadow-sm z-10"></div>
+                    <p class="text-sm font-bold">05:15 抵達策略</p>
+                    <p class="text-xs text-slate-500">搭乘計程車直達入口，保留體力走下坡。</p>
+                </div>
+                <div class="relative">
+                    <div class="absolute -left-10 w-5 h-5 bg-[#3B7AAE] rounded-full border-4 border-white shadow-sm z-10"></div>
+                    <p class="text-sm font-bold">05:45 清水舞台 & 子安塔</p>
+                    <p class="text-xs text-slate-500">黃金低谷期，捕捉無人全景。</p>
+                </div>
+                <div class="relative">
+                    <div class="absolute -left-10 w-5 h-5 bg-[#3B7AAE] rounded-full border-4 border-white shadow-sm z-10"></div>
+                    <p class="text-sm font-bold">06:15 產寧坂 & 二年坂</p>
+                    <p class="text-xs text-slate-500">獨享空無一人的石板古街。</p>
+                </div>
+            </div>
+
+            <div class="mt-6 p-4 bg-slate-50 rounded-2xl text-xs space-y-2 border-l-4 border-[#3B7AAE]">
+                <p>📸 <b>拍照小技巧：</b> 二年坂星巴克尚未開門前的門簾與晨光是絕佳構圖。</p>
+                <p>🚗 <b>交通建議：</b> 清水寺周邊極難停車，清晨務必預約 MK Taxi 或呂布接送。</p>
+            </div>
+        </section>
+
+        <section class="bg-red-50 border border-red-100 p-6 rounded-[2rem]">
+            <div class="flex items-center mb-2">
+                <i class="fas fa-exclamation-triangle text-red-500 mr-2"></i>
+                <h3 class="font-bold text-red-800">體力警示卡</h3>
+            </div>
+            <p class="text-xs text-red-700 leading-relaxed">
+                和服 + 木屐 + 斜坡 = 體力極限。正午穿和服易汗流浹背且腳痛。強烈建議去程（上山）搭車，從高處往低處逛。
+            </p>
+        </section>
+
+        <section class="grid grid-cols-2 gap-4">
+            <div class="korean-card p-5 bg-green-50/50">
+                <span class="category-badge">食物</span>
+                <h3 class="font-bold mt-2">舌尖上的宇治</h3>
+                <ul class="text-[10px] mt-2 space-y-1 text-slate-600">
+                    <li>• 宇治金時冰 (必吃)</li>
+                    <li>• 三色糰子</li>
+                    <li>• 抹茶拉麵 (創意)</li>
+                </ul>
+                <div class="mt-3 tag bg-white text-green-600 inline-block">#必吃</div>
+            </div>
+            <div class="korean-card p-5 bg-blue-50/50">
+                <span class="category-badge">景點</span>
+                <h3 class="font-bold mt-2">文化上的宇治</h3>
+                <ul class="text-[10px] mt-2 space-y-1 text-slate-600">
+                    <li>• 平等院鳳凰堂</li>
+                    <li>• 1 萬日圓紙鈔圖案</li>
+                    <li>• 20 分鐘一場限額</li>
+                </ul>
+                <div class="mt-3 tag bg-white text-blue-600 inline-block">#必拍</div>
+            </div>
+        </section>
+
+        <section class="korean-card p-6">
+            <h2 class="text-lg font-bold text-slate-700 mb-4">特色神祉與祈福</h2>
+            <div class="grid grid-cols-2 gap-3">
+                <div class="border border-slate-100 p-3 rounded-2xl text-center">
+                    <p class="text-xs font-bold">護王神社 🐗</p>
+                    <p class="text-[9px] text-slate-400">足腰健康・野豬守護</p>
+                </div>
+                <div class="border border-slate-100 p-3 rounded-2xl text-center">
+                    <p class="text-xs font-bold">梅宮大社 🐱</p>
+                    <p class="text-[9px] text-slate-400">貓咪神社・安產釀酒</p>
+                </div>
+                <div class="border border-slate-100 p-3 rounded-2xl text-center">
+                    <p class="text-xs font-bold">河合神社 💄</p>
+                    <p class="text-[9px] text-slate-400">第一美麗神・鏡繪馬</p>
+                </div>
+                <div class="border border-slate-100 p-3 rounded-2xl text-center">
+                    <p class="text-xs font-bold">鈴蟲寺 🎋</p>
+                    <p class="text-[9px] text-slate-400">幸福地藏・黃色御守</p>
+                </div>
+            </div>
+            <div class="mt-4 tag bg-amber-100 text-amber-600 w-full text-center">#必買 極美蕾絲御守（下鴨神社）</div>
+        </section>
+
+        <div class="korean-card p-6 bg-slate-800 text-white">
+            <div class="flex items-center mb-3">
+                <i class="fas fa-tshirt mr-2 text-blue-300"></i>
+                <h3 class="font-bold">今日穿搭策略 & 天氣</h3>
+            </div>
+            <div class="space-y-2 text-xs opacity-90">
+                <p>👗 <b>建議穿著：</b> 由於清晨五點低溫且全日步行多，建議「洋蔥式穿法」。和服體驗者請務必自備一雙舒適運動鞋，拍照時再換木屐。</p>
+                <p>☀️ <b>天氣提示：</b> 關西 6 月初多午後陣雨，包包內請備輕便折疊傘。濕度較高，建議穿著透氣棉麻材質。</p>
+            </div>
+        </div>
+
+    </main>
+
+    <nav class="floating-nav px-6 py-3">
+        <div class="flex justify-around items-center">
+            <button class="flex flex-col items-center text-[#3B7AAE]">
+                <i class="fas fa-home text-lg"></i>
+                <span class="text-[10px] mt-1">首頁</span>
+            </button>
+            <button class="flex flex-col items-center text-slate-400">
+                <i class="fas fa-map-marked-alt text-lg"></i>
+                <span class="text-[10px] mt-1">行程</span>
+            </button>
+            <button class="flex flex-col items-center text-slate-400">
+                <i class="fas fa-ticket-alt text-lg"></i>
+                <span class="text-[10px] mt-1">神券</span>
+            </button>
+            <button class="flex flex-col items-center text-slate-400">
+                <i class="fas fa-camera-retro text-lg"></i>
+                <span class="text-[10px] mt-1">私房</span>
+            </button>
+        </div>
+    </nav>
+
+</body>
+</html>
